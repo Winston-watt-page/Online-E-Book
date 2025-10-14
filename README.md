@@ -55,8 +55,7 @@ microservices platform for managing an online e-book store.
         │         PostgreSQL Database          │
         │                                      │
         │  - users                             │
-        │  - products                          │
-        │  - orders                            │
+        │  - products                          │                           │
         │  - order_items                       │
         │  - payments                          │
         └──────────────────────────────────────┘
@@ -387,5 +386,6 @@ Online-E-Book/
 │   └── requirements.txt
 └── README.md
 ```
+
 
 ---
