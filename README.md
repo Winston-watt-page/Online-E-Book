@@ -374,18 +374,16 @@ curl http://localhost:5003/health
 Online-E-Book/
 ├── user_service/
 │   ├── app.py
-│   └── requirements.txt
 ├── catalog_service/
 │   ├── app.py
-│   └── requirements.txt
 ├── order_service/
 │   ├── app.py
-│   └── requirements.txt
 ├── payment_service/
 │   ├── app.py
-│   └── requirements.txt
+└── requirements.txt
 └── README.md
 ```
 
 
 ---
+
